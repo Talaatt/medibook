@@ -1,3 +1,4 @@
+// I, Ahmed Mohamed Talaat (22p0176), did this exam alone, without help from other students,and used AI only as allowed in section 8.1 and declared in my AI chat history.
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
